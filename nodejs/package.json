@@ -1,0 +1,13 @@
+{
+  "name": "ipcrazy-proxy-examples",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Node.js (Undici) and Playwright examples for IPCrazy dynamic residential and static ISP proxies.",
+  "homepage": "https://ipcrazy.com",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "playwright": "^1.49.0",
+    "undici": "^7.2.0"
+  }
+}
