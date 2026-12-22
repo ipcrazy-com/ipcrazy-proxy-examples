@@ -190,6 +190,7 @@ proxy-doctor "socks5h://${IPCRAZY_DYNAMIC_USER}:${IPCRAZY_DYNAMIC_PASS}@gate.ipc
 ## 官方资源
 
 - **官网与定价**：[https://ipcrazy.com](https://ipcrazy.com) · [产品定价](https://ipcrazy.com/pricing)
+- **官方 Chrome 代理插件（Manifest V3）**：[前往 Chrome 应用商店免费安装](https://chromewebstore.google.com/detail/ipcrazy-proxy/gconplafmabijincjjiocmlkbgilenoh)（[功能介绍](https://ipcrazy.com/zh/chrome-extension) · [GitHub](https://github.com/ipcrazy-com/ipcrazy-proxy-extension)）— 支持一键切换 HTTP/HTTPS/SOCKS5、自动 407 鉴权与一键验出口 IP
 - **完整开发文档**：[https://docs.ipcrazy.com](https://docs.ipcrazy.com)
 - **免费 IP 与代理工具箱**：[https://ipcrazy.com/tools](https://ipcrazy.com/tools)
 - **官方 X（Twitter）**：[https://x.com/IPCrazy_com](https://x.com/IPCrazy_com)

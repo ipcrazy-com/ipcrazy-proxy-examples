@@ -190,6 +190,7 @@ You can also inspect exit hygiene in the browser with IPCrazy's 12 free diagnost
 ## Official Resources
 
 - **Website & Pricing**: [https://ipcrazy.com](https://ipcrazy.com) · [Pricing](https://ipcrazy.com/pricing)
+- **Official Chrome Extension (Manifest V3)**: [Install IPCrazy Proxy on Chrome Web Store](https://chromewebstore.google.com/detail/ipcrazy-proxy/gconplafmabijincjjiocmlkbgilenoh) ([Overview](https://ipcrazy.com/chrome-extension) · [GitHub](https://github.com/ipcrazy-com/ipcrazy-proxy-extension)) — 1-click HTTP/HTTPS/SOCKS5 switching, auto 407 auth, smart paste & live exit IP check
 - **Full Documentation**: [https://docs.ipcrazy.com](https://docs.ipcrazy.com)
 - **Free IP & Proxy Tools**: [https://ipcrazy.com/tools](https://ipcrazy.com/tools)
 - **X (Twitter)**: [https://x.com/IPCrazy_com](https://x.com/IPCrazy_com)
